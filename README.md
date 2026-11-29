@@ -111,23 +111,6 @@ Available sample rates, channel counts, and formats depend on your hardware and 
 4. Choose the measurement, FFT size, window, and analysis bandwidth. Configure the generator if needed.
 5. Start capture and, when needed, the generator. Use Measurement Details to inspect results, overlays to compare them, and History to record a session.
 
-## Verify a download
-
-Open a terminal in the folder containing the downloaded EXE. For the current 0.4.0 build:
-
-**PowerShell:**
-
-```powershell
-Get-FileHash -LiteralPath '.\MetrixRTA_0.4.0_031677_x64.exe' -Algorithm SHA256
-```
-
-**Command Prompt (cmd.exe):**
-
-```cmd
-certutil -hashfile "MetrixRTA_0.4.0_031677_x64.exe" SHA256
-```
-
-Compare the resulting hash with the matching `.sha256` asset and the checksum on the release page. For another build, substitute its exact filename. Official binaries are distributed through [this repository's releases](https://github.com/MetrixRTA/MetrixRTA/releases).
 
 ## Antivirus notice
 
