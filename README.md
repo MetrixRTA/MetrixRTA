@@ -129,6 +129,9 @@ For a bug report, include the version and executable filename, Windows version, 
 
 ## Screenshots
 
+<img width="1789" height="1017" alt="image" src="https://github.com/user-attachments/assets/98322551-3e06-40ba-87b1-8399b79f2b1b" />
+
+
 <img width="1918" height="1001" alt="image" src="https://github.com/user-attachments/assets/1a7faef6-525a-4cf8-84f1-317f5d81704a" />
 
 
