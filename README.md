@@ -131,13 +131,6 @@ For a bug report, include the version and executable filename, Windows version, 
 
 <img width="1789" height="1017" alt="image" src="https://github.com/user-attachments/assets/98322551-3e06-40ba-87b1-8399b79f2b1b" />
 
-
-<img width="1918" height="1001" alt="image" src="https://github.com/user-attachments/assets/1a7faef6-525a-4cf8-84f1-317f5d81704a" />
-
-
-<img width="1919" height="1008" alt="image" src="https://github.com/user-attachments/assets/c034668e-57ef-4122-8516-e55c550eaedf" />
-
-
 <img width="1447" height="929" alt="image" src="https://github.com/user-attachments/assets/cda5de0e-a7c0-4fbe-a56e-1c729411cf0e" />
 
 
