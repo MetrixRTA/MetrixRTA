@@ -6,6 +6,9 @@ MetrixRTA combines an FFT analyzer, audio measurements, a test signal generator,
 
 **Free to use · Closed source · Windows x64**
 
+<img width="1916" height="1010" alt="image" src="https://github.com/user-attachments/assets/0e18aa2c-56c0-4ee5-8872-f806110091cf" />
+
+
 ## Download
 
 **[Current pre-release: MetrixRTA 0.4.0](https://github.com/MetrixRTA/MetrixRTA/releases/tag/v0.4.0)** · [All releases and release notes](https://github.com/MetrixRTA/MetrixRTA/releases)
@@ -126,10 +129,6 @@ Download only from the official releases and verify the SHA-256 checksum. A matc
 - [GitHub Issues](https://github.com/MetrixRTA/MetrixRTA/issues) is the place for bug reports and feature requests.
 
 For a bug report, include the version and executable filename, Windows version, audio device and driver, relevant measurement settings, and steps to reproduce. Screenshots and audio-I/O diagnostics can help explain the issue.
-
-## Screenshots
-
-<img width="1916" height="1010" alt="image" src="https://github.com/user-attachments/assets/b4ff1875-0894-4717-abac-bf63b7321ecc" />
 
 ## License and support
 
