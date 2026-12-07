@@ -129,23 +129,7 @@ For a bug report, include the version and executable filename, Windows version, 
 
 ## Screenshots
 
-<img width="1789" height="1017" alt="image" src="https://github.com/user-attachments/assets/98322551-3e06-40ba-87b1-8399b79f2b1b" />
-
-<img width="1447" height="929" alt="image" src="https://github.com/user-attachments/assets/cda5de0e-a7c0-4fbe-a56e-1c729411cf0e" />
-
-
-<img width="1920" height="1032" alt="Screenshot2" src="https://github.com/user-attachments/assets/295d31fc-e1ea-42f2-885e-27859a74b214" />
-<img width="1920" height="1032" alt="Screenshot3" src="https://github.com/user-attachments/assets/b1911b58-ce73-48c8-b7b9-4fd41caceee2" />
-
-![MetrixRTA screenshot](screenshots/Screenshot1.png)
-
-![MetrixRTA screenshot](screenshots/Screenshot_1.png)
-
-![MetrixRTA screenshot](screenshots/Screenshot_2.png)
-
-![MetrixRTA screenshot](screenshots/Screenshot_3.png)
-
-![MetrixRTA screenshot](screenshots/Screenshot_4.png)
+<img width="1916" height="1010" alt="image" src="https://github.com/user-attachments/assets/b4ff1875-0894-4717-abac-bf63b7321ecc" />
 
 ## License and support
 
