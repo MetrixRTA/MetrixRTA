@@ -11,7 +11,7 @@ MetrixRTA combines an FFT analyzer, audio measurements, a test signal generator,
 
 ## Download
 
-**[Current pre-release: MetrixRTA 0.4.0](https://github.com/MetrixRTA/MetrixRTA/releases/tag/v0.4.0)** · [All releases and release notes](https://github.com/MetrixRTA/MetrixRTA/releases)
+**[Current pre-release: MetrixRTA 0.4.1](https://github.com/MetrixRTA/MetrixRTA/releases/tag/v0.4.1)** · [All releases and release notes](https://github.com/MetrixRTA/MetrixRTA/releases)
 
 Download the `.exe` and matching `.sha256` file from the release assets. MetrixRTA is under active development; features and behavior may change between pre-releases.
 
